@@ -34,6 +34,10 @@
       links.push({ label: label.trim(), url: value.trim() });
     }
 
+    const dy = publicUrl(episode?.douyin);
+    if (dy && /(^|\.)douyin\.com$/.test(dy.hostname) && dy.pathname !== "/") {
+      add("抖音", episode.douyin);
+    }
     const yt = publicUrl(episode?.youtube);
     let id = "";
     if (yt && youtube.has(yt.hostname) && yt.pathname === "/watch") {
@@ -45,10 +49,6 @@
     } else if (yt && ((yt.hostname === "youtu.be" && yt.pathname !== "/") ||
       (youtube.has(yt.hostname) && /^\/(shorts|live|clip)\/[^/]+/.test(yt.pathname)))) {
       add("YouTube", episode.youtube);
-    }
-    const dy = publicUrl(episode?.douyin);
-    if (dy && /(^|\.)douyin\.com$/.test(dy.hostname) && dy.pathname !== "/") {
-      add("抖音", episode.douyin);
     }
     if (Array.isArray(episode?.other)) {
       for (const link of episode.other) add(link?.label, link?.url);

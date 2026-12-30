@@ -167,12 +167,13 @@
       actions.append(play);
     }
     for (const link of links) {
-      const a = make("a", "platform", link.label);
+      const a = make("a", link.label === "抖音" ? "primary" : "platform", link.label === "抖音" ? "抖音观看" : link.label);
       a.href = link.url;
       a.rel = "noopener noreferrer";
       a.target = "_blank";
       a.insertAdjacentHTML("beforeend", icon("external"));
-      actions.append(a);
+      if (link.label === "抖音") actions.prepend(a);
+      else actions.append(a);
     }
     if (!actions.childElementCount) {
       const status = make("p", "unavailable");

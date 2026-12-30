@@ -1,10 +1,10 @@
 # 梦系列
 
-车通的心理惊悚短片集。[打开网站](https://sya-tsuu.github.io/dream-series/) · [金河夜车](https://sya-tsuu.github.io/dream-series/ep01.html) · [第三只手](https://sya-tsuu.github.io/dream-series/ep02.html)
+车通的心理惊悚短片集。[打开网站](https://sya-tsuu.github.io/dream-series/) · [金河夜车](https://sya-tsuu.github.io/dream-series/ep01.html) · [第三只手](https://sya-tsuu.github.io/dream-series/ep02.html) · [灯还亮着](https://sya-tsuu.github.io/dream-series/ep03.html)
 
 ## 影片上线时
 
-只改 [episodes.js](episodes.js)。找到对应集号，把公开的 HTTPS 观看地址粘贴在双引号之间。每集可同时保留多个观看平台。没有可用链接的正片页会显示「即将上线」。
+只改 [episodes.js](episodes.js)。找到对应集号，把公开的 HTTPS 观看地址粘贴在双引号之间。每集可同时保留多个观看平台。抖音为首选观看入口，YouTube 为备用。没有可用链接的正片页会显示「即将上线」。
 
 | 字段 | 填法 |
 | --- | --- |

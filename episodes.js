@@ -10,8 +10,8 @@ const episodes = [
     alt: "雪覆盖着老屋，门前只有一行脚印，窗里亮着灯。",
     duration: "03:45",
     status: "public",
-    youtube: "",
-    douyin: "",
+    youtube: "https://youtu.be/gjDr6RQMDps",
+    douyin: "https://v.douyin.com/M9djAVURQ7o/",
     other: [],
     embedUrl: ""
   },
@@ -24,12 +24,25 @@ const episodes = [
     alt: "窗光透过纱帐，两只手之间的床单上又出现了一只手。",
     duration: "04:48",
     status: "public",
-    youtube: "",
-    douyin: "",
+    youtube: "https://youtu.be/r-R_JWqsvgo",
+    douyin: "https://v.douyin.com/_P5CJPuw03A/",
     other: [],
     embedUrl: ""
   },
-  { id: "03", status: "soon" }
+  {
+    id: "03",
+    title: "灯还亮着",
+    synopsis: "除夕夜，我们四个上后山放炮，回来一看，家家户户灯火通明，年夜饭都还热着，可谁也找不着爸妈。后来，街上终于有人声了。数到八的时候，还在我脚底下。数到七，已经到了前头那块井盖儿底下。",
+    thumb: "assets/03-wide.webp",
+    poster: "assets/03-tall.webp",
+    alt: "除夕夜，灯火通明却空无一人的街道。",
+    duration: "05:50",
+    status: "public",
+    youtube: "https://youtu.be/32mju-dwIZ8",
+    douyin: "https://v.douyin.com/o7LQaEntg_4/",
+    other: [],
+    embedUrl: ""
+  }
 ];
 
 if (typeof module !== "undefined") module.exports = episodes;
