@@ -1,0 +1,21 @@
+# 默认忽略新文件。增加剧集时列出每个允许公开的新文件名。
+*
+!/assets/
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/assets/01-tall.webp
+!/assets/01-wide.webp
+!/assets/02-tall.webp
+!/assets/02-wide.webp
+!/assets/eye.svg
+!/assets/rain.webp
+!/build.cjs
+!/ep01.html
+!/ep02.html
+!/ep03.html
+!/episodes.js
+!/index.html
+!/platforms.js
+!/site.js
+!/style.css
