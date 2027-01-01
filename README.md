@@ -43,3 +43,7 @@ git push origin main
 发布源为 GitHub 仓库 Settings → Pages → Deploy from a branch → `main` → `/(root)`。推送后在 Actions 中查看 Pages 部署结果。完成后打开首页、分集链接并刷新，分别在手机和电脑检查显示与播放。
 
 [GitHub Pages 发布说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [YouTube 官方嵌入说明](https://support.google.com/youtube/answer/171780?hl=zh-Hans)
+
+## 中日英本地化
+
+新增已经公开的剧集时，在 `episodes.js` 对应条目的 `translations` 对象中维护 `ja`、`en` 两组 `title`、`synopsis`、`alt` 字段。中文保留在原字段；缺少译文时显示原文。运行 `node build.cjs` 生成新剧集页面，页面自动使用共享 `site.js` 的语言开关。海报和外部视频本身不会因切换网页语言而改变。
