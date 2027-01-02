@@ -8,6 +8,13 @@
   try { localStorage.setItem("dream-series-language", lang); } catch {}
   document.documentElement.lang = lang;
   const dictionary = {
+  "原创主题曲预告": ["オリジナル主題歌予告", "Original theme song · Coming soon"],
+  "醒来不算结案": ["目覚めても、事件は終わらない", "Waking Up Won’t Close the Case"],
+  "车通": ["車通", "Che Tong"],
+  "梦里，女声在吟唱。梦外，男声用说唱追查她留下的线索。直到副歌，两道声音才第一次相遇。": [
+    "夢の中で、女性の歌声が響く。夢の外では、男がラップで彼女の残した手がかりをたどる。サビで初めて、二人の声が重なる。",
+    "She sings in a dream. Awake, he follows her clues one rap verse at a time. Their voices meet for the first time in the chorus."
+  ],
   "敬请期待": [
     "近日公開",
     "Coming soon"
@@ -283,6 +290,9 @@
   }
 
   function drawIndex() {
+    document.querySelectorAll(".song-copy > *").forEach(el => {
+      el.textContent = t(el.textContent);
+    });
     episodes.forEach((ep, i) => {
       const live = isPublic(ep);
       const card = make("a", live ? "card" : "card future");

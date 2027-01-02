@@ -92,6 +92,47 @@ body:not([data-id]) header { position: absolute; top: 0; background: linear-grad
 .list .caption { flex: 1 }
 .list .row { margin-top: 0 }
 .list .caption p { max-width: 46em; font: 16px/2 var(--serif); margin: 12px 40px 0 0; color: #b4bdc5 }
+/* Theme song announcement */
+.theme-song {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 90px);
+  align-items: center;
+  padding: clamp(38px, 5vw, 78px) 4%;
+  border-top: 1px solid var(--line);
+  background: radial-gradient(ellipse at 14% 48%, #25383652, transparent 62%);
+}
+.song-art { position: relative; isolation: isolate }
+.song-art img { width: 76%; height: auto; box-shadow: 3px 7px 25px #000a }
+.song-art::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 2%;
+  right: 0;
+  width: 73%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px #303538, inset 0 0 0 6px #080a0b, 4px 10px 24px #0008;
+  background:
+    radial-gradient(circle, #431713 23%, #c58460 23.4%, #151516 24%, transparent 25%),
+    repeating-radial-gradient(circle, #0004 0 1px, transparent 1px 3px),
+    conic-gradient(from 40deg, #111516, #4a5052 7%, #101316 15%, #09090a 28%, #36393b 36%, #090a0c 46%, #161719);
+}
+.song-copy { max-width: 35em }
+.song-kicker { display: flex; align-items: center; gap: 14px; font-size: 14px; letter-spacing: .13em; color: var(--gold) }
+.song-kicker::before { content: ""; width: 32px; height: 2px; background: #ae4334; flex: none }
+.song-copy h2 { margin: .4em 0 .22em; font: 400 clamp(30px, 3.4vw, 54px)/1.22 var(--serif); letter-spacing: .08em; text-wrap: balance }
+.song-artist { color: var(--gold); font: 18px/1.6 var(--serif); letter-spacing: .1em }
+.song-story { margin-top: 1.25em; color: #b9c0c4; line-height: 1.9; text-wrap: pretty }
+html[lang="en"] .song-copy :is(h2,p) { letter-spacing: normal }
+html[lang="ja"] .song-copy h2 { font-size: clamp(26px, 3vw, 46px); letter-spacing: normal; line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere }
+@media (max-width: 720px) {
+  .theme-song { grid-template-columns: 1fr; gap: 28px; padding: 34px 0 42px }
+  .song-art { width: min(96%, 380px); justify-self: center }
+  .song-story { font-size: 15px; margin-top: 14px }
+  .song-kicker { font-size: 13px }
+}
 footer { margin-top: auto }
 .foot { color: #929ca4; border-top: 1px solid var(--line); font-size: 13px; letter-spacing: .08em; padding-block: 28px }
 .foot b { margin-inline: 7px; color: var(--gold) }
