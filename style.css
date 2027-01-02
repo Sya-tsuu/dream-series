@@ -312,3 +312,16 @@ html[lang="en"] .section-head .english { display:none; }
   .foot {gap:12px;}
 }
 @media(max-width:370px) { .languages button {font-size:11px;padding:4px 3px;} .brand {font-size:16px;} }
+
+.release-label {
+  position: absolute; bottom: 11px; left: 12px; padding: 3px 9px;
+  font: 13px/1.45 var(--serif); letter-spacing: .045em; color: var(--gold);
+  background: #070b0eeb; border: 1px solid #d4af7159; border-radius: 3px;
+}
+.info .episode-hook, .list .caption .episode-hook {
+  font: 500 clamp(17px,1.35vw,22px)/1.65 var(--serif);
+  color: var(--gold); margin-bottom: .65em; text-wrap: pretty;
+}
+@media (max-width: 760px) {
+  .list .release-label { left: 4px; bottom: 4px; padding: 2px 4px; font-size: 11px; letter-spacing: 0 }
+}

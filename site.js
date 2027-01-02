@@ -104,7 +104,7 @@
     "Watch on Douyin"
   ],
   "即将上线": [
-    "近日公開予定",
+    "近日公開",
     "Coming soon"
   ],
   "上一集": [
@@ -301,6 +301,11 @@
       const frame = make("div", "frame");
       if (live) {
         frame.append(cover(ep, "", i));
+        const { links, embedUrl } = window.DreamPlatforms.resolve(ep);
+        if (!links.length && !embedUrl) {
+          frame.append(make("span", "release-label", t("即将上线")));
+          card.setAttribute("aria-label", card.getAttribute("aria-label") + " · " + t("即将上线"));
+        }
         if (ep.duration) frame.append(make("span", "duration", ep.duration));
       } else {
         const pending = make("span", "pending");
@@ -312,7 +317,10 @@
       row.append(make("span", "number", episodeNumber(ep.id)), make("h3", "", name(ep)));
       row.insertAdjacentHTML("beforeend", icon("arrow"));
       caption.append(row);
-      if (live) caption.append(make("p", "", localized(ep, "synopsis")));
+      if (live) {
+        if (ep.hook) caption.append(make("p", "episode-hook", localized(ep, "hook")));
+        caption.append(make("p", "", localized(ep, "synopsis")));
+      }
       card.append(frame, caption);
       $("#cards").append(card);
     });
@@ -403,6 +411,7 @@
       const stage = make("div", "stage");
       stage.append(cover(ep));
       feature.append(stage);
+      if (ep.hook) info.append(make("p", "episode-hook", localized(ep, "hook")));
       info.append(make("p", "synopsis", localized(ep, "synopsis")), watch(ep, stage));
       const extras = make("div", "extras");
       if (ep.poster) {
