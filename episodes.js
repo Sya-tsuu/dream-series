@@ -57,8 +57,8 @@ const episodes = [
     poster: "assets/04-tall.webp",
     duration: "07:46",
     status: "public",
-    youtube: "",
-    douyin: "",
+    youtube: "https://youtu.be/0Lti1qRlgaA",
+    douyin: "https://v.douyin.com/fb1B6PLcSIw/",
     other: [],
     embedUrl: ""
   },
@@ -73,8 +73,8 @@ const episodes = [
     poster: "assets/05-tall.webp",
     duration: "05:39",
     status: "public",
-    youtube: "",
-    douyin: "",
+    youtube: "https://youtu.be/ia3Wj9bqbmI",
+    douyin: "https://v.douyin.com/no5JWGrs3H8/",
     other: [],
     embedUrl: ""
   },
@@ -89,8 +89,8 @@ const episodes = [
     poster: "assets/06-tall.webp",
     duration: "06:59",
     status: "public",
-    youtube: "",
-    douyin: "",
+    youtube: "https://youtu.be/xd2MwirRDM4",
+    douyin: "https://v.douyin.com/5Fsl6vbvwjc/",
     other: [],
     embedUrl: ""
   }
